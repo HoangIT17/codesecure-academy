@@ -1,0 +1,98 @@
+.cardCustom {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    background: #fff;
+    overflow: hidden;
+}
+
+.searchBox {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 5px 15px;
+    transition: all 0.3s;
+}
+
+.searchBox:focus-within {
+    background: #fff;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1);
+}
+
+/* .searchBox input {
+    border: none;
+    background: transparent;
+    box-shadow: none !important;
+} */
+
+.actionBtn {
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid #f1f1f1;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.actionBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.statusPill {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 6px 12px;
+}
+
+/* src/pages/admin/user-management/UserListPage.module.css */
+.cardContainer {
+    background: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    overflow: hidden;
+}
+
+.filterSection {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e9ecef;
+}
+
+.statusActive {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+.statusInactive {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+}
+
+.actionBtn {
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    border: 1px solid #dee2e6;
+    background: white;
+}
+
+.actionBtn:hover {
+    background-color: #f8f9fa47;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.importExcelBtn:hover {
+    background-color: #f8f9fa !important;
+    transform: translateY(-1px);
+}

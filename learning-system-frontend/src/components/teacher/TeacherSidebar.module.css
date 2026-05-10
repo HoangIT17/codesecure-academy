@@ -1,0 +1,141 @@
+/* Giữ nguyên các thuộc tính layout, chỉ đổi màu sắc */
+.sidebarWrapper {
+  width: 280px;
+  min-width: 280px;
+  height: 100vh;
+  background: white;
+  border-right: 1px solid #e9ecef;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.logoArea {
+    display: flex;
+    flex-direction: column; /* ÉP NẰM DỌC GIỐNG STUDENT */
+    align-items: center; /* CĂN GIỮA */
+    justify-content: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ecfdf5; /* Màu xanh nhạt của Teacher */
+}
+
+.logoArea img {
+    width: 110px; /* ĐỂ LOGO TO NHƯ STUDENT */
+    height: auto;
+    object-fit: contain;
+}
+
+.logoArea span {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #065f46; /* Xanh đậm của Teacher */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+    white-space: nowrap; 
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  text-decoration: none !important;
+  color: #4b5563;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.navLink i {
+  width: 20px;
+  text-align: center;
+}
+
+/* Hiệu ứng khi Menu đang được chọn (Active) - Tông Xanh Emerald */
+.navLinkActive {
+  background-color: #10b981 !important; /* Màu xanh Emerald */
+  color: #ffffff !important; /* Chữ trắng */
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3); /* Đổ bóng xanh nhẹ */
+  font-weight: 600;
+}
+
+/* Đảm bảo icon trong thẻ Active cũng biến thành màu trắng */
+.navLinkActive i {
+  color: #ffffff !important;
+}
+
+/* Thêm hiệu ứng di chuyển nhẹ khi hover cho mượt */
+.navLink:hover {
+  background-color: #ecfdf5; /* Xanh lá siêu nhạt */
+  color: #10b981;
+  padding-left: 20px; /* Nhích sang phải giống Admin */
+}
+
+/* ĐIỂM NHẤN: MÀU EMERALD CHO GIẢNG VIÊN */
+.logoutBtn {
+  /* Copy logic d-flex align-items-center gap-3 của Header */
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Khớp với .userSection gap của Header */
+  
+  /* Copy phong cách rounded và text-danger */
+  width: 100%;
+  padding: 8px 12px; /* py-2 tương đương 8px */
+  border-radius: 8px; /* rounded chuẩn */
+  color: #dc3545; /* Màu đỏ text-danger */
+  
+  /* Reset button mặc định */
+  border: none !important;
+  background: transparent !important;
+  font-weight: 600;
+  font-size: 14.5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+/* HIỆU ỨNG HOVER (Lấy cảm hứng từ .notificationBtn:hover) */
+.logoutBtn:hover {
+  background-color: #fff5f5 !important; /* Đỏ nhạt cực nhẹ */
+  color: #bb2d3b; /* Đỏ đậm hơn chút khi di chuột */
+  padding-left: 20px; /* Nhích nhẹ sang phải tạo cảm giác mượt mà */
+}
+
+/* Căn chỉnh Icon chuẩn size 18 (Giống LogOut size={18}) */
+.logoutBtn i {
+  font-size: 18px; 
+  width: 24px; /* Cố định độ rộng để chữ luôn thẳng hàng */
+  text-align: center;
+  flex-shrink: 0;
+}
+
+
+/* 1. Reset nền cho toàn bộ mục con trong sub-menu */
+.subNavLink {
+    background-color: transparent !important; /* Luôn giữ nền trắng */
+    box-shadow: none !important; /* Bỏ đổ bóng xanh */
+    color: #4b5563 !important; /* Chữ màu xám đen mặc định */
+    
+}
+
+/* 2. Khi Click vào (Active) hoặc Hover mục con: CHỈ ĐỔI MÀU CHỮ */
+.subNavLinkActive, 
+.subNavLink:hover {
+    background-color: #f8f9fa !important; /* Nền xám cực nhạt hoặc trắng */
+    color: #10b981 !important; /* Chữ chuyển xanh Emerald */
+    font-weight: 600;
+}
+
+/* 3. Chỉnh icon mục con luôn là màu cam (Giống Portal) */
+.subNavLink i {
+    color: #f37021 !important; 
+    font-size: 14px;
+}
+
+/* 4. Khi active mục con thì icon chuyển xanh theo chữ cho đẹp */
+.subNavLinkActive i {
+    color: #10b981 !important;
+}

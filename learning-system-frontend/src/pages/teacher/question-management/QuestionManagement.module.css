@@ -1,0 +1,52 @@
+/* QuestionManagement.module.css */
+
+.pageContainer {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.breadcrumbActive {
+    color: #10b981 !important;
+    font-weight: 700;
+}
+
+.headerTitle {
+    color: #006D5B;
+    letter-spacing: -1px;
+    font-weight: 800;
+}
+
+.btnCreate {
+    background-color: #10b981;
+    color: white;
+    font-weight: 600;
+    border: none;
+    height: 46px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btnCreate:hover {
+    background-color: #059669;
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
+}
+
+.loadingWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 0;
+}
+
+.spinner {
+    width: 3rem;
+    height: 3rem;
+    color: #10b981;
+}

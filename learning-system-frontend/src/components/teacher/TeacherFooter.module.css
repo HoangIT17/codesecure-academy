@@ -1,0 +1,59 @@
+.footer {
+  height: 45px;
+  background-color: #ffffff;
+  border-top: 1px solid #e9ecef;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: #6c757d;
+  /* Đảm bảo footer luôn nằm dưới cùng */
+  margin-top: auto; 
+}
+
+/* Chấm trạng thái Server cho Giảng viên */
+.serverDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px; /* Hình vuông bo góc nhẹ cho khác biệt với Admin/Student */
+  background-color: #10b981;
+  display: inline-block;
+  margin-right: 6px;
+  /* Hiệu ứng nháy chậm tạo cảm giác hệ thống đang quét (scanning) */
+  animation: server-pulse 3s infinite ease-in-out;
+}
+
+@keyframes server-pulse {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* Các link hỗ trợ trong footer */
+.footer a {
+  text-decoration: none;
+  color: #6c757d;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: #059669; /* Emerald Green khi hover */
+}
+
+/* Divider dọc của Bootstrap tinh chỉnh lại */
+.vr {
+  width: 1px;
+  background-color: #dee2e6;
+  height: 14px;
+  margin: 0 10px;
+}
+
+/* Chữ IT Support nổi bật hơn một chút */
+.itSupport {
+  font-weight: 700;
+  color: #064e3b;
+  background-color: #ecfdf5;
+  padding: 2px 6px;
+  border-radius: 4px;
+}

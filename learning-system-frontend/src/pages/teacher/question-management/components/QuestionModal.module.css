@@ -1,0 +1,56 @@
+/* QuestionModal.module.css */
+.modalOverlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1050;
+    backdrop-filter: blur(4px); /* Hiệu ứng mờ nền chuẩn cao cấp */
+}
+
+.modalContent {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+}
+
+.inputField {
+    border-radius: 10px;
+    border: 2px solid #f1f5f9;
+    transition: all 0.3s ease;
+}
+
+.inputField:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.1);
+}
+
+.optionWrapper {
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.optionCorrect {
+    border-color: #10b981;
+    background-color: #ecfdf5;
+}
+
+.optionLabel {
+    background-color: #f8fafc;
+    font-weight: 700;
+    color: #475569;
+}
+
+.btnSave {
+    background-color: #006D5B !important; /* Thêm !important để đè bệt thằng Bootstrap */
+    color: white !important;
+    border: none !important;
+}
+
+.btnSave:hover {
+    background-color: #005a4b !important;
+}
+
+/* Thêm đoạn này để khi bấm (disabled) nó không bị mờ tịt */
+.btnSave:disabled {
+    background-color: #a7f3d0 !important; 
+    cursor: not-allowed;
+}
